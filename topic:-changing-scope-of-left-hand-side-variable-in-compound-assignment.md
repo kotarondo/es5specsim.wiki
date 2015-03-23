@@ -21,6 +21,6 @@ In the above case, LeftHandSideExpression is 'x'. After step 1, lref is a refere
 
 After step 3, although new variable 'x' has been declared inside the function which covers outside variable 'x', lref is unchanged and still pointing to the outside variable 'x'. Consequently in step 7, the value of r is stored in the outside variable 'x'. 
 
-You can check the precise by [ES5specsim](http://kotarondo.github.io/es5specsim/es5specsim.html) with the browser's debugging feature.
+You can check the detail by [ES5specsim](http://kotarondo.github.io/es5specsim/es5specsim.html) with your browser's debugging feature enabled.
 
 On the other hand, Chrome41 results x to be 'A'. I think this is a nonconformance.
