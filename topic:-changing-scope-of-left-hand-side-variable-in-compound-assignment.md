@@ -23,4 +23,4 @@ After step 3, although new variable 'x' has been declared inside the function wh
 
 You can check the precise by [ES5specsim](http://kotarondo.github.io/es5specsim/es5specsim.html) with the browser's debugging feature.
 
-On the other hand, Chrome41 returns 'A'. I think this is a nonconformance.
+On the other hand, Chrome41 results x to be 'A'. I think this is a nonconformance.
