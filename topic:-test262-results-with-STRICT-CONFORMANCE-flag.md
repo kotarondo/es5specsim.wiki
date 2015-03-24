@@ -56,3 +56,4 @@ which looks like a regular expression literal, but it is not actually.
 In a string literal, \1 is interpreted as an octal escape sequence
 which cause a syntax error when Annex B extensions are disabled.
 
+You can execute test262 visiting http://kotarondo.github.io/es5specsim/tests/test262.html
