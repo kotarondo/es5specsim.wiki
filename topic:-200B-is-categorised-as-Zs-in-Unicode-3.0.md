@@ -1,6 +1,7 @@
 According to the specification (in section 7.2):
 
-    ECMAScript implementations must recognise all of the white space characters defined in Unicode 3.0.
+    ECMAScript implementations must recognise all of the white space characters
+    defined in Unicode 3.0.
 
 And 'white space' here is defined in Table 2 which includes unicode category "Zs".
 
