@@ -1,0 +1,1 @@
+Copyright 2015 Kotaro Endo, All rights reserved.
